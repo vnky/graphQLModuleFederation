@@ -1,0 +1,10 @@
+federation_version: =2.15.0
+subgraphs:
+  locations:
+    routing_url: http://localhost:4101
+    schema:
+      file: ./locations/locations.graphql
+  reviews:
+    routing_url: http://localhost:4100
+    schema:
+      file: ./reviews/reviews.graphql

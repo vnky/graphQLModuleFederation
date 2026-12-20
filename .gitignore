@@ -1,0 +1,40 @@
+# Dependencies (client, reviews, locations — each has its own package.json)
+node_modules/
+
+# Vite / React client production build
+client/dist/
+
+# Vite dependency pre-bundle cache (if ever outside node_modules)
+**/.vite/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage (Vitest in client)
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Optional local Apollo Rover / CLI caches
+.apollo/
